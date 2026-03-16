@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+    <h1>Snake 🐍</h1>
+    <div class="scoreboard">
+        <div class="score-box">
+            <span class="label">Score</span>
+            <span class="value" id="score">0</span>
+        </div>
+        <div class="score-box">
+            <span class="label">Best</span>
+            <span class="value" id="highscore">0</span>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+    <p id="message">Press Space or tap Play to start</p>
+
+    <div class="controls">
+        <div class="control-group">
+            <button class="control-button" id="btn-up">^</button>
+        </div>
+        <div class="control-group">
+            <button class="control-button" id="btn-left">&lt;</button>
+            <button class="control-button" id="btn-play">&gt;</button>
+            <button class="control-button" id="btn-right">&gt;</button>
+        </div>
+        <div class="control-group">
+            <button class="control-button" id="btn-down">&#8964</button>
+        </div>
+    </div>
+
+    <div class="speed-control">
+        <span>Speed:</span>
+        <input type="range" min="1" max="5" value="3" id="speed-slider">
+        <span id="speed-label">Normal</span>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

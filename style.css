@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg:          #0f1117;
+    --surface:     #1a1d27;
+    --border:      #2e3044;
+    --text:        #e8e6de;
+    --text-muted:  #6b6a62;
+    --green-head:  #5dcaa5;
+    --green-body:  #185fa5;
+    --red-food:    #e24b4a;
+    --accent:      #5dcaa5;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Source Sans Pro', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-content: flex-start;
+    min-height: 100vh;
+    padding: 32px 16px
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 440px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.scoreboard {
+    display: flex;
+    gap: 32px;
+}
+
+.score-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.score-box .label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text);
+}
+
+.score-box .value {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+#gameCanvas {
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background-color: var(--surface);
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+#message {
+    font-size: 15px;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.control-group {
+    display: flex;
+    gap: 4px;
+}
+
+.control-button {
+    width: 44px;
+    height: 44px;
+    background-color: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.1s, border-color 0.1s;
+    user-select: none;
+}
+
+.control-button:hover {
+    background: var(--border);
+    border-color: var(--accent);
+}
+
+.control-button:active {
+    background: var(--accent);
+    color: var(--bg);
+}
